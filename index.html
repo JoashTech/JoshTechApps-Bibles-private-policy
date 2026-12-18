@@ -3,53 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - JoshTechApps Bible Applications</title>
+    <title>Privacy Policy - JoshTechApps</title>
     <style>
         body {
             font-family: Arial, sans-serif;
             line-height: 1.6;
-            margin: 0;
+            margin: 0 auto;
             padding: 20px;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
+            max-width: 820px;
             background-color: #f9f9f9;
             color: #333;
         }
         h1, h2, h3 {
             color: #1a73e8;
         }
-        h1 {
-            font-size: 2em;
-            margin-bottom: 0.5em;
-        }
-        h2 {
-            font-size: 1.5em;
-            margin-top: 1.5em;
-        }
-        h3 {
-            font-size: 1.2em;
-            margin-top: 1em;
-        }
-        p, li {
-            font-size: 1em;
-            margin-bottom: 0.8em;
-        }
-        ul {
-            margin-left: 20px;
-        }
-        a {
-            color: #1a73e8;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
+        h1 { font-size: 2em; margin-bottom: 0.3em; }
+        h2 { font-size: 1.4em; margin-top: 1.6em; }
+        h3 { font-size: 1.1em; margin-top: 1em; }
+        p, li { font-size: 1em; margin-bottom: 0.7em; }
+        ul { margin-left: 20px; }
+        a { color: #1a73e8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
         .container {
             background-color: #fff;
-            padding: 20px;
+            padding: 24px;
             border-radius: 8px;
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .last-updated {
+            color: #666;
+            font-size: 0.95em;
+            margin-top: 0;
+        }
+        .info-box {
+            background: #e8f4fd;
+            padding: 16px 20px;
+            border-left: 4px solid #2196F3;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+        .info-box h3 {
+            color: #1976d2;
+            margin-top: 0;
+        }
+        .highlight-box {
+            background: #fff8e1;
+            padding: 16px 20px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+        .website-link {
+            background-color: #e3f2fd;
+            padding: 18px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 25px 0;
+            border: 1px solid #bbdefb;
+        }
+        .website-link a {
+            font-size: 1.1em;
+            color: #1e88e5;
+            font-weight: bold;
         }
         .footer {
             margin-top: 2em;
@@ -59,308 +74,117 @@
             border-top: 1px solid #ddd;
             padding-top: 1em;
         }
-        .app-list {
-            background: #f0f8ff;
-            padding: 20px;
-            border-left: 4px solid #2980b9;
-            margin: 20px 0;
-            border-radius: 8px;
-        }
-        .app-list h3 {
-            color: #1976d2;
-            margin-top: 0;
-        }
-        .app-links {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 10px;
-            margin-top: 15px;
-        }
-        .app-link-item {
-            padding: 10px;
-            background: white;
-            border-radius: 6px;
-            border: 1px solid #e3e3e3;
-        }
-        .app-link-item:hover {
-            background: #f8f9fa;
-            border-color: #d0d7de;
-        }
-        .new-badge {
-            background-color: #27ae60;
-            color: white;
-            font-size: 0.7rem;
-            padding: 2px 6px;
-            border-radius: 20px;
-            margin-left: 8px;
-            display: inline-block;
-        }
-        .important-note {
-            background: #fff3cd;
-            padding: 20px;
-            border-left: 4px solid #ffc107;
-            margin: 20px 0;
-            border-radius: 8px;
-        }
-        .ad-partners {
-            background: #e8f4fd;
-            padding: 20px;
-            border-left: 4px solid #2196F3;
-            margin: 20px 0;
-            border-radius: 8px;
-        }
-        .data-flow {
-            background: #e8f4fd;
-            padding: 20px;
-            border-left: 4px solid #2196F3;
-            margin: 20px 0;
-            border-radius: 8px;
-        }
-        .data-flow h3 {
-            color: #1976d2;
-            margin-top: 0;
-        }
-        .website-link {
-            background-color: #e3f2fd;
-            padding: 20px;
-            border-radius: 12px;
-            text-align: center;
-            margin: 25px 0;
-            border: 2px solid #bbdefb;
-        }
-        .website-link a {
-            font-size: 1.2em;
-            color: #1e88e5;
-            font-weight: bold;
-        }
         @media (max-width: 600px) {
             body { padding: 10px; }
+            .container { padding: 16px; }
             h1 { font-size: 1.5em; }
             h2 { font-size: 1.2em; }
-            h3 { font-size: 1em; }
-            p, li { font-size: 0.9em; }
-            .app-links {
-                grid-template-columns: 1fr;
-            }
+            p, li { font-size: 0.95em; }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Privacy Policy for JoshTechApps Bible Applications</h1>
-        <p class="last-updated">Last Updated: May 14, 2026</p>
+        <h1>Privacy Policy</h1>
+        <p class="last-updated"><strong>Developer:</strong> JoshTechApps &nbsp;|&nbsp; <strong>Last Updated:</strong> December 18, 2026</p>
 
-        <div class="important-note">
-            <h3>📱 ONE UNIFIED PRIVACY POLICY FOR ALL BIBLE APPS</h3>
-            <p>This single privacy policy applies to <strong>all</strong> our Bible applications listed below. All apps share identical functionality, data handling practices, third-party services, and privacy protections.</p>
-        </div>
-
-       <div class="app-list">
-    <h3>📚 All Bible Apps Covered by This Unified Policy:</h3>
-    <div class="app-links">
-        <div class="app-link-item">
-            <strong>American King James Bible (AKJV)</strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.american.kjv" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>Albanian Bible</strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.albanianbible" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>King James Bible with Apocrypha</strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.kjv.with.apocrypha" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>Young's Literal Translation (YLT) Bible</strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.yltbible" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>Women's Bible</strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.womensbible" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-          <div class="app-link-item">
-            <strong>Luganda-English Bible Offline <span class="new-badge">NEW</span></strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.luganda" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>American Standard Bible</strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.bible.asv" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>Geneva Bible (1599) <span class="new-badge">NEW</span></strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.mygenevabible" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>Swedish-English Bible <span class="new-badge">NEW</span></strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.myswedishbible" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>Webster's Bible (1833) <span class="new-badge">NEW</span></strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.webster" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-        <div class="app-link-item">
-            <strong>Jubilee Bible (2000) <span class="new-badge">NEW</span></strong><br>
-            <a href="https://play.google.com/store/apps/details?id=com.joshtechapps.jubileebible" target="_blank">
-                View on Google Play Store
-            </a>
-        </div>
-    </div>
-    <p><em>All listed apps have the same features: daily verses, prayers, quizzes, highlights, notes, and identical data handling.</em></p>
-</div>
-
-        <p><strong>JoshTechApps</strong> ("we," "us," or "our") develops Bible applications ("the Apps") providing daily Bible verses, guidances, prayers, quizzes, highlights, note-taking, and customization features. All our Bible apps share identical functionality and data handling practices.</p>
-
-        <div class="data-flow">
-            <h3>📊 Data Flow Transparency (Applies to All Apps)</h3>
-            <p><strong>Our Role:</strong> We enable third-party services that may collect anonymized data</p>
-            <p><strong>Their Role:</strong> Third-party services independently collect and process device data</p>
-            <p>We do not collect, store, or process device data on our servers - this is handled directly by our partners according to their privacy policies. This applies to ALL our Bible apps.</p>
+        <div class="highlight-box">
+            <h3>Scope of This Policy</h3>
+            <p>This Privacy Policy applies to <strong>all mobile applications published by JoshTechApps</strong> on the Google Play Store (including our Bible, devotional, and reference apps) that link to this page. All covered applications follow the same core privacy, security, and data-handling practices described below.</p>
         </div>
 
-        <div class="ad-partners">
-            <h3>Important Note About Third-Party Services:</h3>
-            <p>All our Bible apps use the same advertising networks and analytics services that may collect anonymized data independently. No user content (e.g., notes, highlights, shared images) is accessed in ANY app. Please review their privacy policies:</p>
-            
-            <h4>Advertising Partners (Used by All Apps):</h4>
-            <ul>
-                <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob Privacy Policy</a></li>
-                <li><a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Ads Privacy Policy</a></li>
-                <li><a href="https://vungle.com/privacy/" target="_blank">Vungle (Liftoff) Privacy Policy</a></li>
-            </ul>
-            
-            <h4>Analytics Partners (Used by All Apps):</h4>
-            <ul>
-                <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Information</a></li>
-                <li><a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a></li>
-            </ul>
+        <p><strong>JoshTechApps</strong> ("we," "us," or "our") develops offline-first Android applications designed to provide Scripture, daily verses, prayers, quizzes, highlights, notes, and reading customization. We respect your privacy and are committed to being transparent about how information is handled when you use our apps.</p>
+
+        <div class="info-box">
+            <h3>Data Flow Summary</h3>
+            <p><strong>Our Servers:</strong> We do <strong>not</strong> operate external servers that collect, store, or sell your personal data, notes, highlights, or favorites.</p>
+            <p><strong>Local Device Storage:</strong> Your personal app content stays offline on your device.</p>
+            <p><strong>Third-Party SDKs:</strong> Trusted third-party services (for ads, analytics, crash reporting, and in-app purchases) may independently collect device and usage data under their own privacy policies.</p>
         </div>
 
-        <h2>1. Data Processing Overview (Identical Across All Apps)</h2>
+        <h2>1. Information We Handle</h2>
         <ul>
-            <li><strong>Advertising Services</strong>: ALL our Bible apps use the same advertising networks (Google AdMob, Unity Ads, Vungle/Liftoff) to display ads. These networks may collect anonymized device identifiers (e.g., Advertising ID), IP address (for country-level targeting), device type, and ad interaction data. No app content (e.g., notes, highlights, shared images) or SMS is accessed in ANY app. See their privacy policies:
-                <ul>
-                    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob's Privacy Policy</a></li>
-                    <li><a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Ads Privacy Policy</a></li>
-                    <li><a href="https://vungle.com/privacy/" target="_blank">Vungle Privacy Policy</a></li>
-                </ul>
-            </li>
-            <li><strong>Analytics Services</strong>: ALL apps use Firebase Analytics which may collect anonymized app usage data (e.g., screen views, button clicks, session duration) and device basics. No personal details or app content (e.g., quiz answers, notes) are collected, as outlined in <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Information</a>.</li>
-            <li><strong>Crash Reporting Services</strong>: ALL apps use Firebase Crashlytics which may collect anonymized crash reports (e.g., stack traces, device model, OS version) to improve stability. No user content or personal data is included, per <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Information</a>.</li>
-            <li><strong>Local Data</strong>: In ALL our Bible apps, notes, favorite verses, quiz progress, highlights, and customizations are stored locally on your device using Room persistence. This data is fully offline, not transmitted to our servers, and deleted upon app uninstall.</li>
-            <li><strong>Notifications</strong>: If enabled in ANY of our apps' settings, we use device permissions to schedule daily verse/prayer reminders at 08:00 and 20:00. No content is tracked.</li>
-            <li><strong>User-Initiated Actions</strong>: Shares of verses (e.g., images to social media, gallery, or SMS) in ANY app are handled by your device's sharing system and not collected or tracked by us.</li>
-            <li><strong>No Personal Information</strong>: We do not collect names, emails, exact locations, photos, files, or SMS in ANY of our Bible apps unless you voluntarily provide them (e.g., via email contact).</li>
+            <li><strong>Local App Data (Offline Only):</strong> Notes, bookmarks, favorites, highlights, quiz progress, prayer records, and font/theme/language preferences are stored locally on your device using Android's internal storage (such as Room Database and SharedPreferences). This data never leaves your device and is deleted when you clear app data or uninstall the app.</li>
+            <li><strong>No Account Required &amp; No Personal Info Collected Directly:</strong> We do not require registration and do not directly collect your name, phone number, contacts, SMS, photos, or precise GPS location unless you voluntarily email us for support.</li>
+            <li><strong>Notifications:</strong> If you opt in to daily verse or prayer reminders, notifications are scheduled locally on your device. No notification activity is sent to us.</li>
+            <li><strong>User-Initiated Sharing &amp; Saving:</strong> When you copy, share, or save a verse image, the action is performed locally via Android's built-in sharing and media tools. We do not track or upload what you share.</li>
         </ul>
 
-        <h2>2. How Data Is Used (Same for All Apps)</h2>
+        <h2>2. Third-Party Services &amp; Data Collection</h2>
+        <p>Our apps integrate industry-standard third-party SDKs that may automatically collect certain technical information (such as Advertising ID, approximate IP-based location, device model, OS version, app interactions, and crash diagnostics) to display ads, process purchases, and maintain app stability.</p>
+
+        <h3>Advertising Partners</h3>
         <ul>
-            <li><strong>Advertising</strong>: Same ad networks use anonymized data to serve relevant ads and measure performance across all apps.</li>
-            <li><strong>Analytics</strong>: Same analytics services use data to help us understand user interactions and enhance features in all apps.</li>
-            <li><strong>Crash Reporting</strong>: Same crash reporting services use data to identify and fix crashes for improved stability in all apps.</li>
-            <li><strong>Local Data</strong>: Notes, favorite verses, quiz progress, and customizations provide personalized features within each app, stored offline identically across all apps.</li>
-            <li><strong>Notifications</strong>: Device permissions deliver user-configured daily reminders in each app where enabled.</li>
+            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob</a></li>
+            <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Ads</a></li>
+            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta Audience Network (Facebook)</a></li>
+            <li><a href="https://vungle.com/privacy/" target="_blank" rel="noopener">Liftoff (Vungle)</a> <em>(where enabled)</em></li>
         </ul>
 
-        <h2>3. Data Sharing (Identical for All Apps)</h2>
-        <p>We do not share local data, user content (e.g., notes, highlights, shared images), notification preferences, or device files from ANY of our Bible apps with third parties. All apps use the same advertising and analytics partners which may collect and process anonymized data independently:</p>
+        <h3>Analytics &amp; Stability</h3>
         <ul>
-            <li><strong>Google AdMob</strong>: May share anonymized device identifiers and ad interactions with ad partners (<a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob Privacy Policy</a>).</li>
-            <li><strong>Unity Ads</strong>: Processes data for ad serving and analytics (<a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Privacy Policy</a>).</li>
-            <li><strong>Vungle (Liftoff)</strong>: Uses data for ad targeting and measurement (<a href="https://vungle.com/privacy/" target="_blank">Vungle Privacy Policy</a>).</li>
-            <li><strong>Firebase Analytics & Crashlytics</strong>: Shares anonymized usage and crash data with Google (<a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a>).</li>
+            <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Analytics &amp; Firebase Crashlytics</a> (Google LLC) &mdash; collects anonymized usage events and crash logs so we can fix bugs and improve app performance.</li>
         </ul>
 
-        <h2>4. Your Choices (Apply to All Apps)</h2>
-        <p>You have the following options regarding your data in ALL our Bible apps:</p>
+        <h3>In-App Purchases &amp; Subscriptions</h3>
         <ul>
-            <li>Opt out of personalized ads by resetting your Advertising ID or disabling personalized ads in your device's settings (e.g., Android Settings > Google > Ads). This affects all apps.</li>
-            <li>Manage data collection through our partners' privacy controls or adjust your device's settings.</li>
-            <li>Disable notifications in each app's settings or your device's notification settings.</li>
-            <li>Delete local data by clearing each app's data through your device's settings or uninstalling the app.</li>
-            <li>Manage user-initiated shares through your device's sharing permissions.</li>
-            <li>Review and manage preferences through our partners' policies (applies to all apps):
-                <ul>
-                    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">AdMob Controls</a></li>
-                    <li><a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Privacy Controls</a></li>
-                    <li><a href="https://vungle.com/privacy/" target="_blank">Vungle Privacy Controls</a></li>
-                </ul>
-            </li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Billing</a> &mdash; Optional ad-removal purchases or subscriptions are processed exclusively by Google Play. JoshTechApps does not receive or store your credit card details, bank information, or billing address.</li>
         </ul>
 
-        <h2>5. Data Retention (Same for All Apps)</h2>
-        <p>Local data (notes, favorite verses, quiz progress, highlights, customizations) in ANY of our Bible apps is retained on your device until you clear the app's data or uninstall it. We do not store personal data on our servers for ANY app. Third-party data is retained per their policies:</p>
+        <h2>3. How Information Is Used</h2>
         <ul>
-            <li><a href="https://policies.google.com/privacy" target="_blank">Google's Data Retention</a></li>
-            <li><a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Data Retention</a></li>
-            <li><a href="https://vungle.com/privacy/" target="_blank">Vungle Data Retention</a></li>
+            <li><strong>Core App Functionality:</strong> Local storage enables offline reading, notes, highlights, prayer tracking, quizzes, and display preferences.</li>
+            <li><strong>Advertising:</strong> Ad partners serve banner, native, interstitial, or rewarded ads and measure ad performance.</li>
+            <li><strong>Performance &amp; Stability:</strong> Analytics and crash diagnostics help us identify crashes, fix bugs, and improve the user experience.</li>
+            <li><strong>Purchase Verification:</strong> Google Play Billing verifies active ad-removal purchases to disable ads for eligible users.</li>
         </ul>
 
-        <h2>6. Children's Privacy (Applies to All Apps)</h2>
-        <p>ALL our Bible apps are rated E for Everyone and are not directed at children under 13. We do not knowingly collect personal information from children under 13 in ANY of our apps. If you are under 13 years of age, please do not submit any Personal Information through our Mobile Applications. We encourage parents and guardians to monitor their children's internet usage and to help us enforce this policy by instructing their children never to provide Personal Information through our Mobile Applications. If we become aware of such data, we will delete it immediately. Please contact us if you have concerns regarding any of our apps.</p>
-
-        <h2>7. Data Security (Identical for All Apps)</h2>
-        <p>ALL our Bible apps rely on Android's built-in security features, such as app sandboxing, to protect local data stored on your device. Since no data from ANY app is transmitted to our servers, there is no risk of server-side data breaches. Our third-party partners implement their own security measures as described in their privacy policies, and these apply uniformly across all our apps.</p>
-
-        <h2>8. International Compliance (Applies to All Apps)</h2>
-        <p>For users in the European Union (GDPR) or California (CCPA), you may have additional rights, such as requesting data access or deletion. Since we only store data locally in ALL our apps and use third-party services for ads and analytics, you can exercise these rights through your device settings or our partners' privacy controls. Contact us for assistance with data subject requests for ANY of our Bible apps.</p>
-
-        <h2>9. Third-Party Services (Same for All Apps)</h2>
-        <p>ALL our Bible apps use the following identical third-party services that may collect anonymized data:</p>
+        <h2>4. Your Choices &amp; Controls</h2>
         <ul>
-            <li><strong>Google AdMob</strong> - Advertising network (used by all apps)</li>
-            <li><strong>Unity Ads</strong> - Advertising network (used by all apps)</li>
-            <li><strong>Vungle (Liftoff)</strong> - Advertising network (used by all apps)</li>
-            <li><strong>Firebase Analytics</strong> - Usage analytics (used by all apps)</li>
-            <li><strong>Firebase Crashlytics</strong> - Crash reporting (used by all apps)</li>
+            <li><strong>Ad Personalization:</strong> You can reset or delete your Advertising ID and opt out of personalized ads via your Android settings (<em>Settings &gt; Google &gt; Ads</em>).</li>
+            <li><strong>Remove Ads:</strong> Where offered, you can purchase an ad-removal option via Google Play inside the app to stop ad requests.</li>
+            <li><strong>Notifications:</strong> Turn daily reminders on or off at any time in the app settings or your Android device notification settings.</li>
+            <li><strong>Delete Local Data:</strong> Clear app storage in Android settings or uninstall the app to permanently remove all locally stored notes, favorites, and preferences.</li>
         </ul>
-        <p>Each service operates under its own privacy policy, and we encourage you to review them. These same services are used identically across ALL our Bible applications.</p>
 
-        <h2>10. Changes to This Unified Policy</h2>
-        <p>We may update this Privacy Policy to reflect changes in our practices, legal requirements, or third-party services. Updates will apply to ALL our Bible apps simultaneously. We will post the updated policy on this page with a revised "Last Updated" date, and your continued use of ANY of our Bible Apps constitutes consent to those changes.</p>
+        <h2>5. Data Security &amp; Retention</h2>
+        <p>All user-created content is protected on your device by Android's app sandboxing. Because we do not store user content on external servers, we do not retain copies of your personal data. Third-party SDK providers retain technical and diagnostic data strictly according to their own published policies and security standards.</p>
 
-        <h2>11. Contact Us</h2>
-        <p>If you have questions or concerns about this Privacy Policy for ANY of our Bible apps, or wish to exercise your data protection rights, please contact us at:</p>
-        <p><strong>Email</strong>: <a href="mailto:contactjoshtech@gmail.com">contactjoshtech@gmail.com</a><br>
-        <strong>Developer</strong>: JoshTechApps</p>
+        <h2>6. Children's Privacy</h2>
+        <p>Our applications are designed for general audiences and are not specifically directed at children under 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information to us, please contact us and we will promptly address it.</p>
 
-        <!-- Website Link Section -->
+        <h2>7. Your Regional Privacy Rights (GDPR, CCPA &amp; Similar Laws)</h2>
+        <p>Depending on your location (including the European Economic Area, United Kingdom, or California), you may have rights to access, correct, delete, or restrict the processing of your personal data, or opt out of targeted advertising. Because JoshTechApps does not maintain user accounts or server-side personal profiles, these controls are primarily exercised through your Android device settings, Google Play account, and the privacy controls of our third-party SDK partners linked above. You may also contact us directly for assistance.</p>
+
+        <h2>8. EEA &amp; UK Advertising Consent (Google UMP)</h2>
+        <p>For users in the European Economic Area (EEA), the United Kingdom (UK), and Switzerland, our apps use Google's <strong>User Messaging Platform (UMP)</strong> to request and manage consent before serving personalized ads through Google AdMob and our mediation partners, in accordance with GDPR and Google's EU User Consent Policy.</p>
+        <ul>
+            <li><strong>Your Choice:</strong> When required by law, a consent message will appear letting you consent to, decline, or customize how your data is used for advertising and measurement.</li>
+            <li><strong>Change or Withdraw Consent:</strong> You can update or withdraw your consent at any time via the <em>Ad Privacy Preferences</em> option in the app (where available), or by clearing the app's data and restarting.</li>
+        </ul>
+
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect new features, updated third-party SDKs, or regulatory requirements. Any changes will be posted on this page with an updated "Last Updated" date.</p>
+
+        <h2>10. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or your data rights for any JoshTechApps application, please contact us:</p>
+        <p>
+            <strong>Developer:</strong> JoshTechApps<br>
+            <strong>Email:</strong> <a href="mailto:contactjoshtech@gmail.com">contactjoshtech@gmail.com</a>
+        </p>
+
         <div class="website-link">
-            <p>Visit our official website for more apps, updates, and support:</p>
-            <a href="https://joshtechapps.netlify.app" target="_blank">
-                View Our Website for more from us
-            </a>
+            <p>Explore more apps and updates from JoshTechApps:</p>
+            <a href="https://joshtechapps.netlify.app" target="_blank" rel="noopener">Visit Our Official Website</a>
         </div>
 
         <div class="footer">
-            <p>© 2025–<span id="currentYear"></span> JoshTechApps. All Bible content used for educational purposes under fair use.<br>
-            "Thy word is a lamp unto my feet, and a light unto my path." – Psalm 119:105</p>
-            
-            <p><em>This unified privacy policy applies to ALL JoshTechApps Bible applications listed above, as they share identical functionality, data handling practices, and privacy protections.</em></p>
+            <p>&copy; 2025&ndash;<span id="currentYear"></span> JoshTechApps. All rights reserved.<br>
+            <em>"Thy word is a lamp unto my feet, and a light unto my path." &ndash; Psalm 119:105</em></p>
         </div>
     </div>
 
     <script>
-        // Automatically update the copyright year range
         document.getElementById("currentYear").textContent = new Date().getFullYear();
     </script>
 </body>
